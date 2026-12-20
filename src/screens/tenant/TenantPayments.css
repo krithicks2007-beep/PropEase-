@@ -1,0 +1,139 @@
+.pay-flow {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.pay-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 18px;
+  border-radius: 14px;
+  background: linear-gradient(150deg, #f1fbf9, #e3f7f4);
+  text-align: center;
+}
+
+.pay-summary__label {
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--teal-600);
+  font-weight: 600;
+}
+
+.pay-summary__amount {
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: -1px;
+  color: var(--ink-900);
+}
+
+.pay-summary__meta {
+  font-size: 10.5px;
+  color: var(--ink-400);
+}
+
+.pay-methods {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.pay-method {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  border: 1.5px solid var(--line-strong);
+  border-radius: 12px;
+  background: #fff;
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    border-color 0.15s ease,
+    background 0.15s ease;
+}
+
+.pay-method:hover {
+  border-color: var(--teal-300);
+}
+
+.pay-method.is-active {
+  border-color: var(--teal-400);
+  background: var(--teal-050);
+}
+
+.pay-method__icon {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  border-radius: 9px;
+  background: #f4f8fa;
+  font-size: 16px;
+}
+
+.pay-method strong {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--ink-900);
+}
+
+.pay-method small {
+  display: block;
+  margin-top: 1px;
+  font-size: 9.5px;
+  color: var(--ink-400);
+}
+
+.pay-note {
+  font-size: 9.5px;
+  text-align: center;
+  color: var(--ink-400);
+}
+
+.pay-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  padding: 22px 10px;
+  text-align: center;
+}
+
+.pay-state h4 {
+  margin-top: 4px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink-900);
+}
+
+.pay-state p {
+  font-size: 11.5px;
+  line-height: 1.6;
+  color: var(--ink-400);
+}
+
+.pay-state__icon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+.pay-state .btn {
+  margin-top: 10px;
+}
+
+@media (max-width: 520px) {
+  .pay-methods {
+    grid-template-columns: 1fr;
+  }
+}

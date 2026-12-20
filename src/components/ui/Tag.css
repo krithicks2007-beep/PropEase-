@@ -1,0 +1,27 @@
+.tag {
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 8px;
+  border-radius: 6px;
+  font-size: 10.5px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.tag--cat {
+  background: #f2f5f9;
+  color: #6d778c;
+}
+.tag--high {
+  background: var(--danger-soft);
+  color: #dd5f5f;
+}
+.tag--med {
+  background: #fdf6de;
+  color: #d3a61f;
+}
+.tag--low {
+  background: var(--success-soft);
+  color: var(--success);
+}

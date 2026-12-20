@@ -1,0 +1,142 @@
+.support-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.support-card {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  box-shadow: 0 1px 2px rgba(46, 42, 91, 0.03);
+}
+
+.support-card__icon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+}
+
+.support-card__icon--mint {
+  background: var(--teal-050);
+  color: var(--teal-600);
+}
+.support-card__icon--yellow {
+  background: #fff8e1;
+  color: var(--yellow-ink);
+}
+.support-card__icon--blue {
+  background: #eaf3fb;
+  color: #5b8fc9;
+}
+
+.support-card h3 {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink-900);
+}
+
+.support-card p {
+  margin-top: 5px;
+  font-size: 11.5px;
+  line-height: 1.65;
+  color: var(--ink-400);
+}
+
+.support-card__cta {
+  align-self: flex-start;
+  margin-top: 14px;
+}
+
+.support-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 14px;
+  color: var(--teal-600);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.support-card__link:hover {
+  color: var(--teal-700);
+}
+
+.faq {
+  display: flex;
+  flex-direction: column;
+}
+
+.faq__item {
+  border-bottom: 1px solid var(--line);
+}
+
+.faq__item:last-child {
+  border-bottom: 0;
+}
+
+.faq__item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 0;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--ink-800);
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq__item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq__icon {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  flex: 0 0 auto;
+  border-radius: 7px;
+  background: #f3f7f9;
+  color: var(--ink-400);
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.faq__item[open] .faq__icon {
+  transform: rotate(45deg);
+  background: var(--teal-050);
+  color: var(--teal-600);
+}
+
+.faq__item p {
+  padding: 0 40px 16px 0;
+  font-size: 11.5px;
+  line-height: 1.75;
+  color: var(--ink-500);
+}
+
+@media (max-width: 560px) {
+  .support-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  .support-card {
+    padding: 16px;
+  }
+  .faq__item p {
+    padding-right: 0;
+  }
+}

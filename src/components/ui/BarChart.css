@@ -1,0 +1,157 @@
+.chart {
+  width: 100%;
+  padding-top: 8px;
+}
+
+.chart__body {
+  display: flex;
+  gap: 12px;
+}
+
+.chart__y {
+  position: relative;
+  flex: 0 0 50px;
+  height: 224px;
+}
+
+.chart__y span {
+  position: absolute;
+  right: 0;
+  transform: translateY(-50%);
+  font-size: 11.5px;
+  letter-spacing: 0.1px;
+  color: #b3bccd;
+  white-space: nowrap;
+}
+
+.chart__main {
+  flex: 1;
+  min-width: 0;
+}
+
+.chart__plot {
+  position: relative;
+  height: 224px;
+}
+
+.chart__grid span {
+  position: absolute;
+  left: 0;
+  right: 0;
+  border-top: 1px solid #f1f5f9;
+}
+
+.chart__bars {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  gap: clamp(6px, 1.7vw, 22px);
+  padding: 0 6px;
+}
+
+.chart__slot {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  flex: 1;
+  height: 100%;
+  cursor: default;
+}
+
+.chart__bar {
+  width: min(18px, 64%);
+  border-radius: 8px 8px 3px 3px;
+  background: var(--blue-bar);
+  transform-origin: bottom center;
+  animation: growBar 0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  transition: background-color 0.18s ease;
+}
+
+.chart__bar.is-today {
+  background: var(--yellow);
+}
+
+.chart__slot:hover .chart__bar {
+  background: #a9ddec;
+}
+
+.chart__slot:hover .chart__bar.is-today {
+  background: var(--yellow-strong);
+}
+
+.chart__tip {
+  position: absolute;
+  z-index: 3;
+  min-width: 96px;
+  padding: 8px 12px 7px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 14px 32px rgba(46, 42, 91, 0.15);
+  text-align: center;
+  pointer-events: none;
+  transition:
+    left 0.22s ease,
+    bottom 0.22s ease;
+  white-space: nowrap;
+}
+
+.chart__tip::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -4px;
+  width: 9px;
+  height: 9px;
+  background: #fff;
+  border-radius: 2px;
+  transform: translateX(-50%) rotate(45deg);
+}
+
+.chart__tip strong {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--teal-600);
+  letter-spacing: -0.2px;
+}
+
+.chart__tip span {
+  display: block;
+  margin-top: 1px;
+  font-size: 9.5px;
+  color: #aab3c4;
+}
+
+.chart__x {
+  display: flex;
+  gap: clamp(6px, 1.7vw, 22px);
+  padding: 12px 6px 0;
+}
+
+.chart__x span {
+  flex: 1;
+  text-align: center;
+  font-size: 11.5px;
+  color: #aab3c4;
+}
+
+@media (max-width: 760px) {
+  .chart__y {
+    flex-basis: 42px;
+    height: 190px;
+  }
+  .chart__plot {
+    height: 190px;
+  }
+  .chart__y span {
+    font-size: 10px;
+  }
+  .chart__x span {
+    font-size: 10px;
+  }
+  .chart__tip {
+    min-width: 84px;
+    padding: 6px 9px;
+  }
+}

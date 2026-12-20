@@ -1,0 +1,86 @@
+.stat {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 16px 18px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.stat__label {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--ink-400);
+}
+
+.stat__value {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.6px;
+  color: var(--ink-900);
+  line-height: 1.25;
+}
+
+.stat__meta {
+  font-size: 11px;
+  color: var(--ink-400);
+}
+
+.stat__icon {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+}
+
+.stat__icon--mint {
+  background: var(--teal-050);
+  color: var(--teal-600);
+}
+.stat__icon--yellow {
+  background: #fff8e1;
+  color: var(--yellow-ink);
+}
+.stat__icon--pink {
+  background: var(--pink-soft);
+  color: #c56a8c;
+}
+.stat__icon--blue {
+  background: #eaf3fb;
+  color: #5b8fc9;
+}
+.stat__icon--red {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+@media (max-width: 560px) {
+  .stat {
+    padding: 13px 14px;
+    border-radius: 14px;
+  }
+  .stat__label {
+    padding-right: 32px;
+    font-size: 10.5px;
+  }
+  .stat__value {
+    font-size: 18px;
+  }
+  .stat__meta {
+    font-size: 10px;
+  }
+  .stat__icon {
+    top: 12px;
+    right: 12px;
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+  }
+}

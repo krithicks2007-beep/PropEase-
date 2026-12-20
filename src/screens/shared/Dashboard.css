@@ -1,0 +1,79 @@
+.dashboard .page-header {
+  margin-bottom: 18px;
+}
+
+.dashboard .stats {
+  margin-bottom: 10px;
+}
+
+.dashboard__bottom {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 234px;
+  align-items: stretch;
+  gap: 30px;
+  margin-top: 4px;
+}
+
+.dashboard__list {
+  min-width: 0;
+}
+
+/* Keep the three-row lists and the promo card compact enough to fit one screen */
+.dashboard .list-row {
+  padding: 9px 6px;
+}
+
+.dashboard .promo {
+  min-height: 214px;
+}
+
+.section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+
+.section-head h2 {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+  color: var(--ink-900);
+}
+
+/* Two compact overview cards below the arrivals list */
+.home-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.home-cards .card__head {
+  padding: 13px 20px;
+}
+
+@media (max-width: 1040px) {
+  .dashboard__bottom {
+    grid-template-columns: minmax(0, 1fr) 210px;
+    gap: 22px;
+  }
+}
+
+@media (max-width: 900px) {
+  .dashboard__bottom,
+  .home-cards {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+  }
+  .home-cards {
+    margin-top: 22px;
+  }
+}
+
+@media (max-width: 560px) {
+  .section-head h2 {
+    font-size: 18px;
+  }
+}

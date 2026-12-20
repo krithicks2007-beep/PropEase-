@@ -1,0 +1,37 @@
+.ticket-issue {
+  display: block;
+  max-width: 200px;
+  font-size: 12px;
+  color: var(--ink-700);
+  line-height: 1.5;
+}
+
+.ticket-tenant,
+.ticket-property {
+  white-space: nowrap;
+}
+
+.ticket-action {
+  display: block;
+  max-width: 190px;
+  font-size: 11px;
+  color: var(--ink-400);
+  line-height: 1.55;
+}
+
+.vendor-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+@media (max-width: 680px) {
+  .ticket-issue,
+  .ticket-action {
+    max-width: none;
+  }
+  .ticket-tenant,
+  .ticket-property {
+    white-space: normal;
+  }
+}

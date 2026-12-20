@@ -1,0 +1,54 @@
+.period {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.period__label {
+  font-size: 13px;
+  color: #a2abbd;
+}
+
+.period__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  height: 36px;
+  padding: 0 11px 0 7px;
+  background: #fff;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--ink-700);
+  cursor: pointer;
+  transition:
+    border-color 0.16s ease,
+    box-shadow 0.16s ease;
+}
+
+.period__btn:hover {
+  border-color: #cfdfe6;
+  box-shadow: 0 4px 12px rgba(46, 42, 91, 0.05);
+}
+
+.period__cal {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--line-strong);
+  border-radius: 7px;
+  color: var(--ink-500);
+}
+
+.period__chev {
+  color: #a7b0c1;
+}
+
+@media (max-width: 520px) {
+  .period {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}

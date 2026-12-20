@@ -1,0 +1,59 @@
+:root {
+  /* Brand */
+  --teal-500: #1fa79b;
+  --teal-600: #178f85;
+  --teal-700: #0f716a;
+  --teal-400: #43bcb1;
+  --teal-300: #8ad6cf;
+  --teal-100: #d5f1ee;
+  --teal-050: #e6f7f4;
+
+  /* Surfaces */
+  --mint-050: #eefafa;
+  --mint-100: #e3f6f7;
+  --white: #ffffff;
+
+  /* Ink */
+  --ink-900: #2e2a5b;
+  --ink-800: #343159;
+  --ink-700: #3d4160;
+  --ink-600: #5b6479;
+  --ink-500: #6f788c;
+  --ink-400: #8b94a8;
+  --ink-300: #b6bfd1;
+  --ink-200: #ccd4e0;
+
+  /* Lines */
+  --line: #edf1f6;
+  --line-strong: #e3e9f1;
+  --line-soft: #f4f7fa;
+
+  /* Accents */
+  --yellow: #ffd84d;
+  --yellow-strong: #ffcf2e;
+  --yellow-soft: #fcf5d9;
+  --yellow-ink: #d9ab1f;
+  --blue-bar: #c9e9f2;
+  --pink: #f8c3d6;
+  --pink-soft: #fce3ec;
+  --pink-strong: #f3a8c3;
+  --danger: #e26060;
+  --danger-soft: #fdeeee;
+  --success: #1f9f83;
+  --success-soft: #e7f7f1;
+
+  /* Shadows */
+  --shadow-frame: 0 30px 80px rgba(16, 113, 106, 0.18), 0 2px 0 rgba(255, 255, 255, 0.25) inset;
+  --shadow-soft: 0 10px 30px rgba(46, 42, 91, 0.06);
+  --shadow-card: 0 6px 20px rgba(46, 42, 91, 0.06);
+  --shadow-pop: 0 24px 60px rgba(25, 60, 66, 0.18);
+
+  /* Radii */
+  --radius-frame: 30px;
+  --radius-panel: 22px;
+  --radius-card: 18px;
+  --radius-pill: 999px;
+
+  /* Type */
+  --font: 'Poppins', 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}

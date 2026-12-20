@@ -1,0 +1,150 @@
+.prop-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
+  gap: 18px;
+}
+
+.prop {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  box-shadow: 0 1px 2px rgba(46, 42, 91, 0.03);
+}
+
+.prop__top {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 18px 20px;
+}
+
+.prop__top--mint {
+  background: linear-gradient(140deg, #e8f9f6 0%, #d3f1eb 100%);
+}
+.prop__top--blue {
+  background: linear-gradient(140deg, #e9f4fc 0%, #d5eaf9 100%);
+}
+.prop__top--pink {
+  background: linear-gradient(140deg, #fdeef3 0%, #fadce7 100%);
+}
+
+.prop__icon {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 auto;
+  border-radius: 11px;
+  background: rgba(255, 255, 255, 0.72);
+  color: var(--teal-600);
+}
+
+.prop__heading {
+  min-width: 0;
+}
+
+.prop__heading h3 {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink-900);
+  letter-spacing: -0.2px;
+}
+
+.prop__heading p {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 3px;
+  font-size: 10.5px;
+  color: var(--ink-500);
+}
+
+.prop__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px 20px 18px;
+}
+
+.prop__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 12px;
+  color: var(--ink-400);
+}
+
+.prop__row strong {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink-900);
+  text-align: right;
+}
+
+.prop__rent {
+  color: var(--success) !important;
+}
+
+.prop__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 13px;
+  border-top: 1px solid var(--line);
+}
+
+.prop-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.prop-form__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.prop-manage {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.prop-manage__summary {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px 16px;
+  border-radius: 13px;
+  background: #f8fbfc;
+}
+
+.prop-manage__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+@media (max-width: 560px) {
+  .prop-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .prop__top {
+    padding: 16px;
+  }
+  .prop__body {
+    padding: 14px 16px 16px;
+  }
+  .prop-form__row {
+    grid-template-columns: 1fr;
+  }
+}
