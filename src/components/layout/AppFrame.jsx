@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
 import { useLocation } from 'react-router-dom'
+import MobileBottomNav from './MobileBottomNav.jsx'
 import Sidebar from './Sidebar.jsx'
 import Topbar from './Topbar.jsx'
 import './AppFrame.css'
 
-export default function AppFrame({ nav, children }) {
+export default function AppFrame({ nav, bottomNav, children }) {
   const { pathname } = useLocation()
   const scrollRef = useRef(null)
   const [mobileNavOpen, setMobileNavOpen] = useState(false)
@@ -42,6 +43,7 @@ export default function AppFrame({ nav, children }) {
           <div className="page-scroll" ref={scrollRef}>
             {children}
           </div>
+          <MobileBottomNav items={bottomNav} />
         </section>
       </div>
     </div>

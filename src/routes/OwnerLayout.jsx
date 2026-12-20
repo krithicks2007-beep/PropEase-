@@ -11,9 +11,15 @@ const nav = [
   { label: 'Support', to: '/owner/support', icon: 'support' },
 ]
 
+const bottomNav = [
+  { label: 'Home', to: '/owner', icon: 'home', end: true },
+  { label: 'Payments', to: '/owner/payments', icon: 'card' },
+  { label: 'Maintenance', to: '/owner/maintenance', icon: 'wrench' },
+]
+
 export default function OwnerLayout() {
   return (
-    <AppFrame nav={nav}>
+    <AppFrame nav={nav} bottomNav={bottomNav}>
       <Outlet />
     </AppFrame>
   )

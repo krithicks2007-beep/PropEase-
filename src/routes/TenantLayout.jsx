@@ -10,9 +10,15 @@ const nav = [
   { label: 'Support', to: '/tenant/support', icon: 'support' },
 ]
 
+const bottomNav = [
+  { label: 'Home', to: '/tenant', icon: 'home', end: true },
+  { label: 'Maintenance', to: '/tenant/maintenance', icon: 'wrench' },
+  { label: 'Lease chat', to: '/tenant/lease-chat', icon: 'chat' },
+]
+
 export default function TenantLayout() {
   return (
-    <AppFrame nav={nav}>
+    <AppFrame nav={nav} bottomNav={bottomNav}>
       <Outlet />
     </AppFrame>
   )
